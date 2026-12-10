@@ -224,3 +224,6 @@ p.script{margin:0 0 .15em}
 h2.group{font-size:clamp(1.7rem,4.6vw,2.1rem);margin:40px auto 14px;text-align:center;max-width:820px}
 h2.group::after{content:"";display:block;width:60px;height:1px;background:var(--gold);margin:12px auto 0}
 @media (max-width:640px){.hero .spark:nth-child(3),.hero .spark:nth-child(6),.hero .spark:nth-child(10){display:none}}
+
+/* Phone: show the new, wider band a little larger, trimming a sliver off each side */
+@media (max-width:640px){.hero .band{overflow:hidden}.hero .band .m{width:122%;max-width:none;margin-left:-8%}}
